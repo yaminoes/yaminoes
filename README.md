@@ -1,4 +1,4 @@
-![](https://komarev.com/ghpvc/?username=yaminoes&color=lightgrey&style=plastic&label=　+♡+　)　　sign the [ata](https://flowglow.atabook.org) & visit [rentry](https://rentry.co/16Aug)
+![](https://komarev.com/ghpvc/?username=yaminoes&color=lightgrey&style=plastic&label=　+♡+　)　　sign the [ata](https://flowglow.atabook.org) & visit [rentry](https://rentry.co/--exe)
 
 ——— also [deco](https://colormytree.me/2026/01KB9DJX1F42CJ84W42HVR4MJZ) my 🎄 for good luck 
 
